@@ -1,0 +1,15 @@
+/Users/gabrielbolante/Documents/APPDEV/ConsoleAPP(Management)/ConsoleAPP(Management)/bin/Debug/net7.0/ConsoleAPP(Management)
+/Users/gabrielbolante/Documents/APPDEV/ConsoleAPP(Management)/ConsoleAPP(Management)/bin/Debug/net7.0/ConsoleAPP(Management).deps.json
+/Users/gabrielbolante/Documents/APPDEV/ConsoleAPP(Management)/ConsoleAPP(Management)/bin/Debug/net7.0/ConsoleAPP(Management).runtimeconfig.json
+/Users/gabrielbolante/Documents/APPDEV/ConsoleAPP(Management)/ConsoleAPP(Management)/bin/Debug/net7.0/ConsoleAPP(Management).dll
+/Users/gabrielbolante/Documents/APPDEV/ConsoleAPP(Management)/ConsoleAPP(Management)/bin/Debug/net7.0/ConsoleAPP(Management).pdb
+/Users/gabrielbolante/Documents/APPDEV/ConsoleAPP(Management)/ConsoleAPP(Management)/obj/Debug/net7.0/ConsoleAPP(Management).csproj.AssemblyReference.cache
+/Users/gabrielbolante/Documents/APPDEV/ConsoleAPP(Management)/ConsoleAPP(Management)/obj/Debug/net7.0/ConsoleAPP(Management).GeneratedMSBuildEditorConfig.editorconfig
+/Users/gabrielbolante/Documents/APPDEV/ConsoleAPP(Management)/ConsoleAPP(Management)/obj/Debug/net7.0/ConsoleAPP(Management).AssemblyInfoInputs.cache
+/Users/gabrielbolante/Documents/APPDEV/ConsoleAPP(Management)/ConsoleAPP(Management)/obj/Debug/net7.0/ConsoleAPP(Management).AssemblyInfo.cs
+/Users/gabrielbolante/Documents/APPDEV/ConsoleAPP(Management)/ConsoleAPP(Management)/obj/Debug/net7.0/ConsoleAPP(Management).csproj.CoreCompileInputs.cache
+/Users/gabrielbolante/Documents/APPDEV/ConsoleAPP(Management)/ConsoleAPP(Management)/obj/Debug/net7.0/ConsoleAPP(Management).dll
+/Users/gabrielbolante/Documents/APPDEV/ConsoleAPP(Management)/ConsoleAPP(Management)/obj/Debug/net7.0/refint/ConsoleAPP(Management).dll
+/Users/gabrielbolante/Documents/APPDEV/ConsoleAPP(Management)/ConsoleAPP(Management)/obj/Debug/net7.0/ConsoleAPP(Management).pdb
+/Users/gabrielbolante/Documents/APPDEV/ConsoleAPP(Management)/ConsoleAPP(Management)/obj/Debug/net7.0/ConsoleAPP(Management).genruntimeconfig.cache
+/Users/gabrielbolante/Documents/APPDEV/ConsoleAPP(Management)/ConsoleAPP(Management)/obj/Debug/net7.0/ref/ConsoleAPP(Management).dll
